@@ -496,3 +496,6 @@ This project is provided for **educational purposes only**. Automating Clash of 
 - Do not share your account credentials or API keys with anyone.
 
 The authors take no responsibility for any consequences of using this software.
+
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/coc-auto-attack)
